@@ -97,6 +97,12 @@ export const categories = [
     description:
       "SQL validation, reconciliation, ETL testing, and data integrity",
   },
+  {
+    name: "Frontend Fundamentals",
+    icon: "code",
+    color: "blue",
+    description: "HTML, CSS, and Javascript Fundamentals",
+  },
 ];
 
 export const questions = [
@@ -104,6 +110,7 @@ export const questions = [
     id: "Q1",
     category: "SQL Server Foundations",
     day: 1,
+    careerLevel: "Junior",
     question:
       "A query filters a large Orders table by CustomerId and CreatedAt. The table already has a clustered primary key on OrderId. Which index is the strongest starting point?",
     answers: [
@@ -125,6 +132,7 @@ export const questions = [
     id: "Q2",
     category: "SQL Server Foundations",
     day: 1,
+    careerLevel: "Junior",
     question:
       "A report must return every department, including departments that currently have no employees. Which query pattern preserves those departments?",
     answers: [
@@ -190,6 +198,7 @@ export const questions = [
     id: "Q5",
     category: "Python Backend Development",
     day: 2,
+    careerLevel: "Junior",
     question:
       "A Python service needs to read a large newline-delimited file without loading all records into memory. Which approach is most appropriate?",
     answers: [
@@ -255,6 +264,7 @@ export const questions = [
     id: "Q8",
     category: "Python Backend Development",
     day: 2,
+    careerLevel: "Junior",
     question:
       "A service opens a database connection and must release it even when a query raises an exception. Which Python pattern is best?",
     answers: [
@@ -276,6 +286,7 @@ export const questions = [
     id: "Q9",
     category: "REST APIs",
     day: 3,
+    careerLevel: "Junior",
     question:
       "A client sends the same payment request twice because the first response timed out. Which API design most directly prevents creating two charges?",
     answers: [
@@ -297,6 +308,7 @@ export const questions = [
     id: "Q10",
     category: "REST APIs",
     day: 3,
+    careerLevel: "Junior",
     question:
       "A client updates only a user's displayName and should not replace other user fields. Which HTTP method best communicates this partial update?",
     answers: [
@@ -318,6 +330,7 @@ export const questions = [
     id: "Q11",
     category: "React Development",
     day: 4,
+    careerLevel: "Junior",
     question:
       "A component fetches search results when a query changes. Older requests can finish after newer ones and overwrite the latest results. What is a robust fix?",
     answers: [
@@ -339,6 +352,7 @@ export const questions = [
     id: "Q12",
     category: "React Development",
     day: 4,
+    careerLevel: "Mid-Level",
     question:
       "A parent renders a list of editable rows. After deleting the first row, the remaining rows display another row's input state. What is the most likely issue?",
     answers: [
@@ -382,6 +396,7 @@ export const questions = [
     id: "Q14",
     category: "Architecture & Security",
     day: 5,
+    careerLevel: "Mid-Level",
     question:
       "A web application needs to store user passwords for later authentication. Which approach is appropriate?",
     answers: [
@@ -403,6 +418,7 @@ export const questions = [
     id: "Q15",
     category: "Git / Azure / Docker",
     day: 6,
+    careerLevel: "Mid-Level",
     question:
       "A team wants repeatable Docker builds and a smaller production image. Which approach is generally most effective?",
     answers: [
@@ -424,6 +440,7 @@ export const questions = [
     id: "Q16",
     category: "Git / Azure / Docker",
     day: 6,
+    careerLevel: "Mid-Level",
     question:
       "A Git feature branch has diverged from main, and the team wants a linear history before merging. Which action is appropriate if the branch is not shared?",
     answers: [
@@ -489,6 +506,7 @@ export const questions = [
     id: "Q19",
     category: "SQL Server Foundations",
     day: 1,
+    careerLevel: "Junior",
     question:
       "A query repeatedly counts active orders for a date range. The underlying table is large and writes occur frequently. Which approach is a reasonable optimization after validating the access pattern?",
     answers: [
@@ -510,6 +528,7 @@ export const questions = [
     id: "Q20",
     category: "SQL Server Foundations",
     day: 1,
+    careerLevel: "Junior",
     question:
       "Which statement about SQL Server transactions and isolation levels is most accurate?",
     answers: [
@@ -531,6 +550,7 @@ export const questions = [
     id: "Q21",
     category: "Python Backend Development",
     day: 2,
+    careerLevel: "Junior",
     question:
       "Which statement best describes Python's mutable default argument risk?",
     answers: [
@@ -552,6 +572,7 @@ export const questions = [
     id: "Q22",
     category: "Python Backend Development",
     day: 2,
+    careerLevel: "Junior",
     question:
       "A CPU-heavy Python function is called concurrently by an async endpoint. What change is most appropriate?",
     answers: [
@@ -573,6 +594,7 @@ export const questions = [
     id: "Q23",
     category: "REST APIs",
     day: 3,
+    careerLevel: "Junior",
     question:
       "Which status-code choice best represents an existing resource that cannot be created or completed because of a request's current state?",
     answers: [
@@ -594,6 +616,7 @@ export const questions = [
     id: "Q24",
     category: "REST APIs",
     day: 3,
+    careerLevel: "Mid-Level",
     question:
       "An API page is large and may change while clients traverse it. Which pagination design is generally strongest for stable traversal?",
     answers: [
@@ -615,6 +638,7 @@ export const questions = [
     id: "Q25",
     category: "React Development",
     day: 4,
+    careerLevel: "Mid-Level",
     question:
       "A component's expensive derived value depends only on a large input array that rarely changes. Which React optimization is most appropriate?",
     answers: [
@@ -636,6 +660,7 @@ export const questions = [
     id: "Q26",
     category: "React Development",
     day: 4,
+    careerLevel: "Mid-Level",
     question:
       "A child component receives an object prop constructed inline and a memoized callback, yet it still renders more often than expected. What should be checked first?",
     answers: [
@@ -657,6 +682,7 @@ export const questions = [
     id: "Q27",
     category: "Architecture & Security",
     day: 5,
+    careerLevel: "Mid-Level",
     question:
       "A public API accepts a redirect target supplied by a client. What is the safest handling strategy?",
     answers: [
@@ -678,6 +704,7 @@ export const questions = [
     id: "Q28",
     category: "Architecture & Security",
     day: 5,
+    careerLevel: "Mid-Level",
     question:
       "Which is the strongest starting point for protecting a public API's authorization decisions?",
     answers: [
@@ -699,6 +726,7 @@ export const questions = [
     id: "Q29",
     category: "Git / Azure / Docker",
     day: 6,
+    careerLevel: "Mid-Level",
     question:
       "A containerized application needs a database password at runtime without baking it into the image or source control. Which approach is generally appropriate?",
     answers: [
@@ -720,6 +748,7 @@ export const questions = [
     id: "Q30",
     category: "Git / Azure / Docker",
     day: 6,
+    careerLevel: "Mid-Level",
     question:
       "A deployment pipeline has separate build and deploy stages. Which practice is most consistent with reproducible delivery?",
     answers: [
@@ -763,6 +792,7 @@ export const questions = [
     id: "Q32",
     category: "AI & LLMs",
     day: 7,
+    careerLevel: "Mid-Level",
     question:
       "An embedding search index stores product descriptions and must support a new 'brand' filter. Which approach is generally appropriate?",
     answers: [
@@ -1434,7 +1464,7 @@ export const questions = [
     id: "Q65",
     category: "SQL Server Foundations",
     day: 1,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What is the primary difference between WHERE and HAVING?",
     answers: [
       "WHERE filters rows before grouping; HAVING filters groups after aggregation",
@@ -1455,7 +1485,7 @@ export const questions = [
     id: "Q66",
     category: "Python Backend Development",
     day: 2,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What is the main difference between a Python List and Tuple?",
     answers: [
       "Lists are mutable while tuples are immutable",
@@ -1475,7 +1505,7 @@ export const questions = [
     id: "Q67",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What happens when useEffect has an empty dependency array?",
     answers: [
       "Runs after every render",
@@ -1496,7 +1526,7 @@ export const questions = [
     id: "Q68",
     category: "REST APIs",
     day: 3,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What is the difference between HTTP 401 and 403?",
     answers: [
       "401 means authentication failed or is missing; 403 means authenticated but forbidden",
@@ -1576,27 +1606,6 @@ export const questions = [
       1: "Edge Runtime does not support arbitrary Python execution.",
       2: "Heavy CPU workloads are better suited for dedicated compute services.",
       3: "Batch jobs belong in scheduled backend infrastructure.",
-    },
-  },
-  {
-    id: "Q72",
-    category: "Next.js Architecture",
-    day: 8,
-    careerLevel: "Senior",
-    question: "What is the primary benefit of Next.js Route Handlers?",
-    answers: [
-      "They allow backend logic and API endpoints to be implemented within the application",
-      "They replace React components and pages",
-      "They eliminate the need for caching",
-      "They execute only in the user's browser",
-    ],
-    correctAnswer: 0,
-    explanation:
-      "Route Handlers provide API functionality and server-side business logic directly within a Next.js application.",
-    wrongAnswerExplanations: {
-      1: "Pages and components remain core application building blocks.",
-      2: "Caching remains important for performance.",
-      3: "Route Handlers execute server-side.",
     },
   },
   {
@@ -2672,7 +2681,7 @@ export const questions = [
   },
 
   {
-    id: "Q119",
+    id: "Q121",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2694,7 +2703,7 @@ export const questions = [
   },
 
   {
-    id: "Q120",
+    id: "Q122",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2716,7 +2725,7 @@ export const questions = [
   },
 
   {
-    id: "Q121",
+    id: "Q123",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2738,7 +2747,7 @@ export const questions = [
   },
 
   {
-    id: "Q122",
+    id: "Q124",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2761,7 +2770,7 @@ export const questions = [
   },
 
   {
-    id: "Q123",
+    id: "Q125",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2783,7 +2792,7 @@ export const questions = [
   },
 
   {
-    id: "Q124",
+    id: "Q126",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2806,7 +2815,7 @@ export const questions = [
   },
 
   {
-    id: "Q125",
+    id: "Q127",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2828,7 +2837,7 @@ export const questions = [
   },
 
   {
-    id: "Q126",
+    id: "Q128",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2851,7 +2860,7 @@ export const questions = [
   },
 
   {
-    id: "Q127",
+    id: "Q129",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2874,7 +2883,7 @@ export const questions = [
   },
 
   {
-    id: "Q128",
+    id: "Q130",
     category: "QA Automation & Testing",
     day: 9,
     careerLevel: "Senior",
@@ -2897,7 +2906,7 @@ export const questions = [
   },
 
   {
-    id: "Q129",
+    id: "Q131",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -2919,7 +2928,7 @@ export const questions = [
   },
 
   {
-    id: "Q130",
+    id: "Q132",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -2942,7 +2951,7 @@ export const questions = [
   },
 
   {
-    id: "Q131",
+    id: "Q133",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -2964,7 +2973,7 @@ export const questions = [
   },
 
   {
-    id: "Q132",
+    id: "Q134",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -2986,7 +2995,7 @@ export const questions = [
   },
 
   {
-    id: "Q133",
+    id: "Q135",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -3009,7 +3018,7 @@ export const questions = [
   },
 
   {
-    id: "Q134",
+    id: "Q136",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -3032,7 +3041,7 @@ export const questions = [
   },
 
   {
-    id: "Q135",
+    id: "Q137",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -3055,7 +3064,7 @@ export const questions = [
   },
 
   {
-    id: "Q136",
+    id: "Q138",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -3077,7 +3086,7 @@ export const questions = [
   },
 
   {
-    id: "Q137",
+    id: "Q139",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -3099,7 +3108,7 @@ export const questions = [
   },
 
   {
-    id: "Q138",
+    id: "Q140",
     category: "CI/CD & Test Automation",
     day: 9,
     careerLevel: "Senior",
@@ -3122,7 +3131,7 @@ export const questions = [
   },
 
   {
-    id: "Q139",
+    id: "Q141",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3144,7 +3153,7 @@ export const questions = [
   },
 
   {
-    id: "Q140",
+    id: "Q142",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3167,7 +3176,7 @@ export const questions = [
   },
 
   {
-    id: "Q141",
+    id: "Q143",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3189,7 +3198,7 @@ export const questions = [
   },
 
   {
-    id: "Q142",
+    id: "Q144",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3212,7 +3221,7 @@ export const questions = [
   },
 
   {
-    id: "Q143",
+    id: "Q145",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3235,7 +3244,7 @@ export const questions = [
   },
 
   {
-    id: "Q144",
+    id: "Q146",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3257,7 +3266,7 @@ export const questions = [
   },
 
   {
-    id: "Q145",
+    id: "Q147",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3280,7 +3289,7 @@ export const questions = [
   },
 
   {
-    id: "Q146",
+    id: "Q148",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3303,7 +3312,7 @@ export const questions = [
   },
 
   {
-    id: "Q147",
+    id: "Q149",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3326,7 +3335,7 @@ export const questions = [
   },
 
   {
-    id: "Q148",
+    id: "Q150",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3348,10 +3357,10 @@ export const questions = [
   },
 
   {
-    id: "Q149",
+    id: "Q151",
     category: "SQL Server Foundations",
     day: 1,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "You need to return states that have more than 100 customers. Which query pattern is correct?",
     answers: [
@@ -3370,10 +3379,10 @@ export const questions = [
     },
   },
   {
-    id: "Q150",
+    id: "Q152",
     category: "SQL Server Foundations",
     day: 1,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "Which statement best describes normalization?",
     answers: [
       "Structuring tables to reduce redundancy and data anomalies",
@@ -3391,10 +3400,10 @@ export const questions = [
     },
   },
   {
-    id: "Q151",
+    id: "Q153",
     category: "SQL Server Foundations",
     day: 1,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "Which query is considered non-sargable?",
     answers: [
       "WHERE YEAR(OrderDate) = 2026",
@@ -3412,10 +3421,10 @@ export const questions = [
     },
   },
   {
-    id: "Q152",
+    id: "Q154",
     category: "Python Backend Development",
     day: 2,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "Why might you choose a tuple instead of a list?",
     answers: [
       "The data should not change after creation",
@@ -3433,10 +3442,10 @@ export const questions = [
     },
   },
   {
-    id: "Q153",
+    id: "Q155",
     category: "Python Backend Development",
     day: 2,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "What is an advantage of using a generator instead of returning a list?",
     answers: [
@@ -3455,10 +3464,10 @@ export const questions = [
     },
   },
   {
-    id: "Q154",
+    id: "Q156",
     category: "Python Backend Development",
     day: 2,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What is the average lookup complexity of a Python dictionary?",
     answers: ["O(1)", "O(n)", "O(log n)", "O(n²)"],
     correctAnswer: 0,
@@ -3471,10 +3480,10 @@ export const questions = [
     },
   },
   {
-    id: "Q155",
+    id: "Q157",
     category: "REST APIs",
     day: 3,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "A request contains an invalid JWT token. Which status code is most appropriate?",
     answers: [
@@ -3493,10 +3502,10 @@ export const questions = [
     },
   },
   {
-    id: "Q156",
+    id: "Q158",
     category: "REST APIs",
     day: 3,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "An authenticated user attempts to access an admin-only endpoint. Which response is correct?",
     answers: ["403 Forbidden", "401 Unauthorized", "201 Created", "200 OK"],
@@ -3510,10 +3519,10 @@ export const questions = [
     },
   },
   {
-    id: "Q157",
+    id: "Q159",
     category: "REST APIs",
     day: 3,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What makes a REST API stateless?",
     answers: [
       "Each request contains all information needed to be processed",
@@ -3531,10 +3540,10 @@ export const questions = [
     },
   },
   {
-    id: "Q158",
+    id: "Q160",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "When does the cleanup function returned by useEffect execute?",
     answers: [
       "Before the effect reruns and when the component unmounts",
@@ -3552,10 +3561,10 @@ export const questions = [
     },
   },
   {
-    id: "Q159",
+    id: "Q161",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "What happens if useEffect is declared without a dependency array?",
     answers: [
@@ -3574,10 +3583,10 @@ export const questions = [
     },
   },
   {
-    id: "Q160",
+    id: "Q162",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "Why is a dependency array important for useEffect?",
     answers: [
       "It controls when React reruns the effect",
@@ -3595,7 +3604,7 @@ export const questions = [
     },
   },
   {
-    id: "Q161",
+    id: "Q163",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3617,7 +3626,7 @@ export const questions = [
     },
   },
   {
-    id: "Q162",
+    id: "Q164",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3639,7 +3648,7 @@ export const questions = [
     },
   },
   {
-    id: "Q163",
+    id: "Q165",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3660,7 +3669,7 @@ export const questions = [
     },
   },
   {
-    id: "Q164",
+    id: "Q166",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3682,7 +3691,7 @@ export const questions = [
     },
   },
   {
-    id: "Q165",
+    id: "Q167",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3704,7 +3713,7 @@ export const questions = [
     },
   },
   {
-    id: "Q166",
+    id: "Q168",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3726,7 +3735,7 @@ export const questions = [
     },
   },
   {
-    id: "Q167",
+    id: "Q169",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3747,7 +3756,7 @@ export const questions = [
     },
   },
   {
-    id: "Q168",
+    id: "Q170",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3769,7 +3778,7 @@ export const questions = [
     },
   },
   {
-    id: "Q169",
+    id: "Q171",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3790,7 +3799,7 @@ export const questions = [
     },
   },
   {
-    id: "Q170",
+    id: "Q172",
     category: "Data Validation & Database Testing",
     day: 9,
     careerLevel: "Senior",
@@ -3813,10 +3822,10 @@ export const questions = [
   },
 
   {
-    id: "Q171",
+    id: "Q173",
     category: "SQL Server Foundations",
     day: 1,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What is the primary difference between WHERE and HAVING in SQL?",
     answers: [
       "WHERE filters rows before grouping, while HAVING filters groups after aggregation",
@@ -3835,10 +3844,10 @@ export const questions = [
   },
 
   {
-    id: "Q172",
+    id: "Q174",
     category: "SQL Server Foundations",
     day: 1,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "Which query correctly returns states with more than 100 customers?",
     answers: [
@@ -3858,10 +3867,10 @@ export const questions = [
   },
 
   {
-    id: "Q173",
+    id: "Q175",
     category: "Python Backend Development",
     day: 2,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What is the key difference between a Python list and tuple?",
     answers: [
       "Lists are mutable while tuples are immutable",
@@ -3880,10 +3889,10 @@ export const questions = [
   },
 
   {
-    id: "Q174",
+    id: "Q176",
     category: "Python Backend Development",
     day: 2,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "When would a tuple generally be preferred over a list?",
     answers: [
       "When the collection should remain unchanged after creation",
@@ -3902,10 +3911,10 @@ export const questions = [
   },
 
   {
-    id: "Q175",
+    id: "Q177",
     category: "Python Backend Development",
     day: 2,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "Why might a tuple be chosen as a dictionary key instead of a list?",
     answers: [
@@ -3925,10 +3934,10 @@ export const questions = [
   },
 
   {
-    id: "Q176",
+    id: "Q178",
     category: "REST APIs",
     day: 3,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "What is the difference between HTTP 401 and HTTP 403?",
     answers: [
       "401 indicates authentication is missing or invalid, while 403 means authentication succeeded but access is denied",
@@ -3947,10 +3956,10 @@ export const questions = [
   },
 
   {
-    id: "Q177",
+    id: "Q179",
     category: "REST APIs",
     day: 3,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "A valid user attempts to access an administrator-only endpoint. Which response is most appropriate?",
     answers: [
@@ -3970,10 +3979,10 @@ export const questions = [
   },
 
   {
-    id: "Q178",
+    id: "Q180",
     category: "REST APIs",
     day: 3,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "A request contains no authentication token at all. Which status code is generally most appropriate?",
     answers: [
@@ -3993,10 +4002,10 @@ export const questions = [
   },
 
   {
-    id: "Q179",
+    id: "Q181",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "What happens when useEffect is declared with an empty dependency array?",
     answers: [
@@ -4016,10 +4025,10 @@ export const questions = [
   },
 
   {
-    id: "Q180",
+    id: "Q182",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "When does the cleanup function returned from useEffect execute?",
     answers: [
       "Before the effect reruns and when the component unmounts",
@@ -4038,10 +4047,10 @@ export const questions = [
   },
 
   {
-    id: "Q181",
+    id: "Q183",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question:
       "What happens when useEffect is declared without a dependency array?",
     answers: [
@@ -4061,10 +4070,10 @@ export const questions = [
   },
 
   {
-    id: "Q182",
+    id: "Q184",
     category: "React Development",
     day: 4,
-    careerLevel: "Mid",
+    careerLevel: "Mid-Level",
     question: "Why is the dependency array important in useEffect?",
     answers: [
       "It controls when React should rerun an effect based on value changes",
@@ -4081,16 +4090,443 @@ export const questions = [
       3: "Effects and event handlers solve different problems.",
     },
   },
-].map((question) => ({
-  ...question,
-  careerLevel:
-    question.careerLevel ??
-    (question.day <= 2
-      ? "Junior"
-      : question.day <= 5
-        ? "Junior to Mid-Level"
-        : "Mid-Level"),
-}));
+
+  {
+    id: "Q185",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question:
+      "What is the primary difference between var and let in JavaScript?",
+    answers: [
+      "let has block scope while var has function scope",
+      "var can store strings while let cannot",
+      "let is asynchronous while var is synchronous",
+      "var is only available in ES6 and later",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "The key difference is scope. let is limited to the block in which it is declared, while var is scoped to the containing function.",
+    wrongAnswerExplanations: {
+      1: "Both var and let can store strings and other JavaScript data types.",
+      2: "Scope and execution behavior are unrelated concepts.",
+      3: "let was introduced in ES6, while var existed since the beginning of JavaScript.",
+    },
+  },
+
+  {
+    id: "Q186",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question: "How does hoisting differ between var and let?",
+    answers: [
+      "var is hoisted and initialized to undefined, while let is hoisted but cannot be accessed before initialization",
+      "Neither var nor let are hoisted",
+      "Both var and let are initialized to undefined and behave identically",
+      "let is hoisted but var is not",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Both are hoisted, but let exists in the temporal dead zone until initialized, preventing access before declaration.",
+    wrongAnswerExplanations: {
+      1: "Both declarations are hoisted by JavaScript.",
+      2: "Their initialization behavior differs significantly.",
+      3: "var is also hoisted.",
+    },
+  },
+
+  {
+    id: "Q187",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question: "What is the difference between == and ===?",
+    answers: [
+      "== compares values after type coercion, while === compares both type and value",
+      "=== only works with numbers",
+      "== compares type while === compares only values",
+      "There is no difference in modern JavaScript",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "=== is the strict equality operator and does not perform type conversion before comparison.",
+    wrongAnswerExplanations: {
+      1: "=== works with all JavaScript types.",
+      2: "The descriptions of == and === are reversed.",
+      3: "The difference remains important and frequently tested.",
+    },
+  },
+
+  {
+    id: "Q188",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question: "What is the primary difference between let and const?",
+    answers: [
+      "let variables can be reassigned while const variables cannot",
+      "const variables must always contain strings",
+      "let variables are block-scoped and const variables are function-scoped",
+      "const variables cannot hold objects or arrays",
+    ],
+    correctAnswer: 0,
+    explanation: "A const variable cannot be reassigned after declaration.",
+    wrongAnswerExplanations: {
+      1: "const can store any JavaScript data type.",
+      2: "Both let and const use block scope.",
+      3: "Objects and arrays can be assigned to const variables.",
+    },
+  },
+
+  {
+    id: "Q189",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question: "What is the difference between undefined and null?",
+    answers: [
+      "undefined usually represents a missing value assigned by JavaScript, while null is an intentional empty value",
+      "Both values are completely identical",
+      "null means the variable was never declared",
+      "undefined is only used in arrays",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "undefined often means a value has not been assigned, while null intentionally represents the absence of a value.",
+    wrongAnswerExplanations: {
+      1: "They are different primitive values.",
+      2: "Undeclared variables throw a ReferenceError.",
+      3: "undefined appears in many situations outside arrays.",
+    },
+  },
+
+  {
+    id: "Q190",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question: "Which action would most likely improve website performance?",
+    answers: [
+      "Lazy loading images and components that are not immediately needed",
+      "Increasing image resolution beyond display requirements",
+      "Loading every component during initial page render",
+      "Disabling browser caching",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Lazy loading reduces the amount of work required during the initial page load.",
+    wrongAnswerExplanations: {
+      1: "Larger images increase page weight.",
+      2: "Loading unnecessary code initially hurts performance.",
+      3: "Caching generally improves performance.",
+    },
+  },
+
+  {
+    id: "Q191",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question: "In JavaScript, what does the 'this' keyword typically refer to?",
+    answers: [
+      "The object that owns or invokes the current function",
+      "The function's return value",
+      "The global DOM tree",
+      "The most recently declared variable",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "The value of this depends on how a function is called and the execution context.",
+    wrongAnswerExplanations: {
+      1: "this is unrelated to return values.",
+      2: "this may refer to various objects, not the entire DOM.",
+      3: "Variable declarations do not control this.",
+    },
+  },
+
+  {
+    id: "Q192",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question: "How do arrow functions differ from regular functions?",
+    answers: [
+      "Arrow functions do not have their own this binding",
+      "Arrow functions can only return primitive values",
+      "Arrow functions are always asynchronous",
+      "Arrow functions cannot accept parameters",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Arrow functions inherit this from the surrounding lexical scope.",
+    wrongAnswerExplanations: {
+      1: "Arrow functions can return any type.",
+      2: "Arrow functions can be synchronous or asynchronous.",
+      3: "Arrow functions support parameters.",
+    },
+  },
+
+  {
+    id: "Q193",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question:
+      "What is a key difference between a function declaration and a function expression?",
+    answers: [
+      "Function declarations are fully hoisted, while function expressions behave like variable assignments",
+      "Function expressions cannot accept arguments",
+      "Function declarations only work inside classes",
+      "Function expressions automatically execute when defined",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Function declarations may be called before they appear in code due to hoisting.",
+    wrongAnswerExplanations: {
+      1: "Function expressions support parameters normally.",
+      2: "Function declarations work throughout JavaScript.",
+      3: "Function expressions require invocation.",
+    },
+  },
+
+  {
+    id: "Q194",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question:
+      "What is the output of this code?\n\nsetTimeout(() => console.log('a'), 0);\nconsole.log('b');\nconsole.log('c');",
+    answers: ["b, c, a", "a, b, c", "b, a, c", "c, b, a"],
+    correctAnswer: 0,
+    explanation:
+      "The timeout callback enters the event queue and executes after the synchronous code has completed.",
+    wrongAnswerExplanations: {
+      1: "setTimeout does not execute immediately.",
+      2: "The event loop processes callbacks after synchronous code completes.",
+      3: "console.log('b') executes first.",
+    },
+  },
+
+  {
+    id: "Q195",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question: "What is included in the CSS Box Model?",
+    answers: [
+      "Content, padding, border, and margin",
+      "Content, grid, flexbox, and border",
+      "HTML, CSS, JavaScript, and DOM",
+      "Width, height, color, and display",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "The box model describes how an element's space is calculated on the page.",
+    wrongAnswerExplanations: {
+      1: "Grid and flexbox are layout systems, not box model components.",
+      2: "Those are web technologies, not box model parts.",
+      3: "These are CSS properties, not box model layers.",
+    },
+  },
+
+  {
+    id: "Q196",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question: "What is CSS specificity?",
+    answers: [
+      "A weighting system used to determine which styles are applied",
+      "A browser's rendering speed",
+      "A method of compressing CSS files",
+      "A replacement for media queries",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Specificity determines which CSS rule wins when multiple rules target the same element.",
+    wrongAnswerExplanations: {
+      1: "Specificity influences styling decisions, not rendering speed.",
+      2: "CSS minification is unrelated.",
+      3: "Media queries and specificity serve different purposes.",
+    },
+  },
+
+  {
+    id: "Q197",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question:
+      "What is a common Flexbox approach for centering a div horizontally and vertically?",
+    answers: [
+      "display:flex; justify-content:center; align-items:center;",
+      "display:block; margin-left:auto;",
+      "position:fixed; right:0;",
+      "overflow:hidden;",
+    ],
+    correctAnswer: 0,
+    explanation: "Flexbox provides simple horizontal and vertical centering.",
+    wrongAnswerExplanations: {
+      1: "This does not center vertically.",
+      2: "Positioning alone does not center content.",
+      3: "Overflow controls clipping rather than alignment.",
+    },
+  },
+
+  {
+    id: "Q198",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question:
+      "What is the primary difference between a div and a section element?",
+    answers: [
+      "section has semantic meaning while div is primarily a generic container",
+      "div supports CSS while section does not",
+      "section is only allowed once per page",
+      "div elements cannot contain headings",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "section provides semantic meaning about related content while div serves as a generic grouping element.",
+    wrongAnswerExplanations: {
+      1: "Both support CSS styling.",
+      2: "Multiple section elements can appear on a page.",
+      3: "div elements can contain headings.",
+    },
+  },
+
+  {
+    id: "Q199",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Junior",
+    question:
+      "What is the difference between display:block and display:inline?",
+    answers: [
+      "Block elements start on a new line while inline elements continue within the current line",
+      "Inline elements are always larger than block elements",
+      "Block elements cannot contain other elements",
+      "Inline elements automatically use Flexbox",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Block elements occupy the full available width while inline elements flow within text content.",
+    wrongAnswerExplanations: {
+      1: "Element size depends on styling and content.",
+      2: "Block elements frequently contain other elements.",
+      3: "Display types and Flexbox are different concepts.",
+    },
+  },
+
+  {
+    id: "Q200",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question:
+      "Which position value keeps an element fixed on screen even while scrolling?",
+    answers: ["fixed", "relative", "static", "absolute"],
+    correctAnswer: 0,
+    explanation:
+      "Fixed elements remain attached to the viewport and do not move during scrolling.",
+    wrongAnswerExplanations: {
+      1: "Relative positioning remains in normal document flow.",
+      2: "Static is the default positioning mode.",
+      3: "Absolute positioning depends on a positioned ancestor.",
+    },
+  },
+
+  {
+    id: "Q201",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question:
+      "What is the difference between visibility:hidden and display:none?",
+    answers: [
+      "visibility:hidden keeps the element in layout while display:none removes it from layout flow",
+      "Both behave exactly the same",
+      "display:none only works on images",
+      "visibility:hidden removes the element from the DOM",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "visibility:hidden keeps layout space reserved while display:none removes the element from the page layout.",
+    wrongAnswerExplanations: {
+      1: "Their layout behavior is significantly different.",
+      2: "display:none works on all HTML elements.",
+      3: "The element still exists in the DOM.",
+    },
+  },
+
+  {
+    id: "Q202",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question: "How is a CSS triangle commonly created?",
+    answers: [
+      "Using zero width/height and manipulating element borders",
+      "Using only a border-radius property",
+      "Using display:flex and justify-content:center",
+      "Using z-index without borders",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "CSS triangles are generally created by using transparent borders and a visible border side.",
+    wrongAnswerExplanations: {
+      1: "border-radius creates curves rather than triangles.",
+      2: "Flexbox controls layout rather than shape creation.",
+      3: "z-index controls stacking order.",
+    },
+  },
+
+  {
+    id: "Q203",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question: "What are CSS pseudo-elements commonly used for?",
+    answers: [
+      "Adding styled content before or after elements without modifying HTML",
+      "Creating JavaScript event listeners",
+      "Replacing semantic HTML elements",
+      "Executing backend business logic",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Pseudo-elements such as ::before and ::after provide decorative or supplemental content.",
+    wrongAnswerExplanations: {
+      1: "Pseudo-elements are not JavaScript features.",
+      2: "They do not replace semantic structure.",
+      3: "Backend logic cannot be executed through CSS.",
+    },
+  },
+
+  {
+    id: "Q204",
+    category: "Frontend Fundamentals",
+    day: 10,
+    careerLevel: "Mid-Level",
+    question: "What are HTML data attributes primarily used for?",
+    answers: [
+      "Storing custom metadata that can be accessed by JavaScript or CSS",
+      "Replacing localStorage",
+      "Executing database queries",
+      "Improving CSS specificity automatically",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Data attributes allow developers to store custom information directly on HTML elements.",
+    wrongAnswerExplanations: {
+      1: "localStorage serves a different purpose.",
+      2: "Data attributes do not interact directly with databases.",
+      3: "Specificity calculation is unaffected by data attributes.",
+    },
+  },
+];
 
 export function slugifyCategory(category) {
   return category
