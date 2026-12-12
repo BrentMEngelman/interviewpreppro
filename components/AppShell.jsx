@@ -16,8 +16,8 @@ export default function AppShell({ children }) {
   const { state, toggleTheme } = useProgress();
 
   return (
-    <div className="app-shell flex">
-      <aside className="sidebar hidden min-h-screen flex-col border-r px-5 py-7 md:flex" style={{ borderColor: "var(--border)", background: "var(--surface)" }}>
+    <div className="app-shell flex ">
+      <aside className="sidebar hidden min-h-screen flex-col border-r px-5 py-7 md:flex fixed" style={{ borderColor: "var(--border)", background: "var(--surface)" }}>
         <Link href="/" className="mb-12 flex items-center gap-3 px-2 no-underline" aria-label="InterviewPrep Pro home">
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-500/15 text-xl text-violet-300"><FiLayers /></span>
           <span className="text-[15px] font-bold tracking-tight" style={{ color: "var(--text)" }}>InterviewPrep<span className="text-violet-400"> Pro</span></span>

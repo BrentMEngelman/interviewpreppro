@@ -2897,6 +2897,457 @@ export const questions = [
   },
 
   {
+    id: "Q129",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What is the primary purpose of a CI/CD pipeline?",
+    answers: [
+      "Automate building, testing, and deploying software changes consistently",
+      "Replace source control systems such as Git",
+      "Eliminate the need for testing before deployment",
+      "Allow developers to bypass code reviews",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "CI/CD pipelines automate validation and deployment processes, helping teams deliver software safely, consistently, and frequently.",
+    wrongAnswerExplanations: {
+      1: "Source control remains essential and works alongside CI/CD systems.",
+      2: "Testing is typically a critical stage within a CI/CD pipeline.",
+      3: "Code reviews often remain an important quality gate.",
+    },
+  },
+
+  {
+    id: "Q130",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "Why should automated tests be integrated into a GitLab CI/CD pipeline?",
+    answers: [
+      "To detect defects early and prevent broken code from reaching later environments",
+      "To eliminate the need for manual testing entirely",
+      "To reduce application memory usage automatically",
+      "To make code reviews unnecessary",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Automated testing helps identify issues quickly and prevents unstable code from progressing through the release process.",
+    wrongAnswerExplanations: {
+      1: "Manual testing and exploratory testing still provide value.",
+      2: "Test automation does not directly impact memory utilization.",
+      3: "Code reviews provide insights beyond automated testing.",
+    },
+  },
+
+  {
+    id: "Q131",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What is the primary benefit of shift-left testing?",
+    answers: [
+      "Identifying defects earlier in the development lifecycle when they are less expensive to fix",
+      "Moving all testing activities into production",
+      "Replacing developers with automation engineers",
+      "Avoiding the need for requirements reviews",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Shift-left testing emphasizes earlier validation, reducing cost and improving software quality before release.",
+    wrongAnswerExplanations: {
+      1: "Testing in production may still occur but is not the goal of shift-left testing.",
+      2: "Development and testing roles remain complementary.",
+      3: "Requirements reviews help prevent defects before implementation.",
+    },
+  },
+
+  {
+    id: "Q132",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What is the purpose of a quality gate within a CI/CD pipeline?",
+    answers: [
+      "Prevent code from progressing if validation criteria are not met",
+      "Automatically deploy every commit regardless of test results",
+      "Increase build times to reduce deployment frequency",
+      "Store production secrets in source control",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Quality gates enforce standards such as code coverage, security scans, and test success before deployment continues.",
+    wrongAnswerExplanations: {
+      1: "Failing tests should normally stop progression through the pipeline.",
+      2: "Quality gates focus on software quality rather than slowing delivery.",
+      3: "Secrets should be managed using secure secret-management systems.",
+    },
+  },
+
+  {
+    id: "Q133",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "Why are dependency vulnerability scans commonly included in CI/CD pipelines?",
+    answers: [
+      "To identify known security risks in third-party libraries before release",
+      "To improve SQL query execution speed",
+      "To automatically generate unit tests",
+      "To replace penetration testing efforts completely",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Dependency scanning detects publicly disclosed vulnerabilities in software packages and libraries.",
+    wrongAnswerExplanations: {
+      1: "Security scanning does not optimize database performance.",
+      2: "Dependency scanners identify risks rather than create tests.",
+      3: "Security testing requires multiple complementary approaches.",
+    },
+  },
+
+  {
+    id: "Q134",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "What is the purpose of artifact promotion in a deployment pipeline?",
+    answers: [
+      "Move the exact same validated build artifact through environments without rebuilding it",
+      "Recompile the application separately in every environment",
+      "Allow production servers to modify application source code",
+      "Eliminate environment-specific configuration management",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Artifact promotion improves consistency by ensuring the tested build is the same one deployed to production.",
+    wrongAnswerExplanations: {
+      1: "Rebuilding introduces opportunities for unintended differences.",
+      2: "Source code changes should occur before builds are produced.",
+      3: "Configuration management remains important.",
+    },
+  },
+
+  {
+    id: "Q135",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "What is the primary advantage of a blue-green deployment strategy?",
+    answers: [
+      "It reduces risk by allowing traffic to switch between two identical environments",
+      "It removes the need for rollback procedures",
+      "It guarantees applications contain no defects",
+      "It doubles database storage automatically",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Blue-green deployments allow rapid rollback by maintaining separate environments and controlling traffic routing.",
+    wrongAnswerExplanations: {
+      1: "Rollback planning remains essential.",
+      2: "Deployment strategies cannot eliminate software defects.",
+      3: "Storage requirements depend on implementation.",
+    },
+  },
+
+  {
+    id: "Q136",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question: "How does a canary deployment reduce deployment risk?",
+    answers: [
+      "It exposes a small subset of users to changes before full rollout",
+      "It deploys only during non-business hours",
+      "It prevents monitoring from detecting errors",
+      "It removes the need for load testing",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Canary deployments allow teams to validate production behavior on limited traffic before broad release.",
+    wrongAnswerExplanations: {
+      1: "Timing alone does not define a canary deployment.",
+      2: "Monitoring becomes even more important during canary releases.",
+      3: "Pre-release testing remains important.",
+    },
+  },
+
+  {
+    id: "Q137",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What is a test harness?",
+    answers: [
+      "A framework or supporting code used to execute, monitor, and validate automated tests",
+      "A database backup mechanism",
+      "A cloud-hosted application monitoring platform",
+      "A security policy document",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "A test harness provides utilities, execution logic, mock services, and validation components used by automated tests.",
+    wrongAnswerExplanations: {
+      1: "Backups are unrelated to automated testing frameworks.",
+      2: "Monitoring tools have a different purpose.",
+      3: "Policies complement testing but are not test harnesses.",
+    },
+  },
+
+  {
+    id: "Q138",
+    category: "CI/CD & Test Automation",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "Which activity most directly supports release readiness validation?",
+    answers: [
+      "Reviewing test results, quality metrics, unresolved defects, and deployment readiness criteria",
+      "Deploying software immediately after compilation succeeds",
+      "Disabling failing tests to achieve a passing pipeline",
+      "Skipping regression testing when schedules are compressed",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Release readiness reviews assess quality, risk, testing outcomes, and operational preparedness before deployment approval.",
+    wrongAnswerExplanations: {
+      1: "Compilation success alone does not confirm release quality.",
+      2: "Disabling tests hides risk rather than addressing it.",
+      3: "Regression testing helps identify unintended side effects before release.",
+    },
+  },
+
+  {
+    id: "Q139",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What is the primary purpose of data reconciliation testing?",
+    answers: [
+      "Verify that source and target systems contain consistent and expected data after movement or transformation",
+      "Improve database query performance by creating indexes",
+      "Generate synthetic data for load testing automatically",
+      "Replace business-user acceptance testing",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Data reconciliation testing validates that records, totals, and business-critical values match between source and target systems after ETL processes, migrations, or integrations.",
+    wrongAnswerExplanations: {
+      1: "Index creation improves performance but does not validate data accuracy.",
+      2: "Test data generation is a separate testing activity.",
+      3: "Reconciliation testing complements rather than replaces user acceptance testing.",
+    },
+  },
+
+  {
+    id: "Q140",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "When validating an ETL process, what is the most reliable approach for verifying transformed values?",
+    answers: [
+      "Compare transformed records against independently calculated expected results",
+      "Confirm the ETL job completed successfully without warnings",
+      "Verify row counts match between source and destination only",
+      "Review the ETL developer's implementation notes",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Business transformations should be independently validated to ensure calculations and mappings produce expected results.",
+    wrongAnswerExplanations: {
+      1: "Successful execution does not guarantee correct data transformation.",
+      2: "Matching row counts do not validate business logic accuracy.",
+      3: "Documentation is useful but cannot replace data validation.",
+    },
+  },
+
+  {
+    id: "Q141",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What is the purpose of referential integrity testing?",
+    answers: [
+      "Verify relationships between parent and child records remain valid",
+      "Measure transaction performance under concurrent load",
+      "Validate API authentication tokens",
+      "Check dashboard rendering performance",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Referential integrity testing ensures foreign-key relationships remain accurate and related records are properly linked.",
+    wrongAnswerExplanations: {
+      1: "Performance testing serves a different purpose.",
+      2: "Authentication token validation belongs to API security testing.",
+      3: "Dashboard rendering is unrelated to relational integrity.",
+    },
+  },
+
+  {
+    id: "Q142",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "A source table contains 50,000 rows, while the target contains 49,950 rows after loading. What should be done first?",
+    answers: [
+      "Investigate missing records and determine whether business filtering rules explain the difference",
+      "Immediately reload all target data",
+      "Assume duplicate records were removed correctly",
+      "Increase server memory allocation",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Differences must be reconciled to determine whether records were intentionally excluded or if a defect exists.",
+    wrongAnswerExplanations: {
+      1: "Reloading data without investigation can repeat the same issue.",
+      2: "Assumptions about data quality should never replace validation.",
+      3: "Memory allocation does not explain missing business records.",
+    },
+  },
+
+  {
+    id: "Q143",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "What is the strongest validation technique for a financial report?",
+    answers: [
+      "Reconcile report totals against trusted source system calculations",
+      "Validate that all report pages load successfully",
+      "Verify database indexes exist on reporting tables",
+      "Compare font formatting to development standards",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Financial reports must be validated against authoritative systems to ensure accuracy and compliance.",
+    wrongAnswerExplanations: {
+      1: "Page rendering does not confirm data accuracy.",
+      2: "Indexes may improve performance but not correctness.",
+      3: "Formatting validation does not verify calculations.",
+    },
+  },
+
+  {
+    id: "Q144",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What does data completeness testing verify?",
+    answers: [
+      "All required records and mandatory fields are present after processing",
+      "The database server has sufficient storage capacity",
+      "Every query executes in under one second",
+      "The application meets accessibility standards",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Completeness testing ensures expected data arrives correctly and that required attributes are populated.",
+    wrongAnswerExplanations: {
+      1: "Storage utilization is an infrastructure concern.",
+      2: "Performance requirements are separate from completeness validation.",
+      3: "Accessibility testing addresses usability rather than data quality.",
+    },
+  },
+
+  {
+    id: "Q145",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "When testing Apache Superset dashboards, what should be validated beyond visual appearance?",
+    answers: [
+      "Filters, calculations, permissions, dataset mappings, and displayed metrics",
+      "Only chart colors and branding consistency",
+      "The number of dashboards deployed to production",
+      "Browser cache expiration settings exclusively",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "BI dashboard testing requires validating data accuracy, security, calculations, filtering behavior, and user permissions.",
+    wrongAnswerExplanations: {
+      1: "Visual validation alone cannot ensure correct reporting.",
+      2: "Quantity does not validate quality.",
+      3: "Caching is only one small aspect of dashboard delivery.",
+    },
+  },
+
+  {
+    id: "Q146",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "A database migration moves data from SQL Server to Amazon Aurora. What should be validated after migration?",
+    answers: [
+      "Data integrity, application compatibility, reconciliation results, and regression behavior",
+      "Only whether migration scripts completed successfully",
+      "Only whether all tables exist in the destination",
+      "Only database backup schedules in the new environment",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Successful migrations require comprehensive validation of data, functionality, and application behavior.",
+    wrongAnswerExplanations: {
+      1: "Migration success alone does not guarantee correct data.",
+      2: "Table existence does not validate contents.",
+      3: "Backups are important but do not prove migration correctness.",
+    },
+  },
+
+  {
+    id: "Q147",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question:
+      "Why is transaction testing important when validating business-critical workflows?",
+    answers: [
+      "It confirms multi-step operations succeed completely or rollback safely when failures occur",
+      "It automatically improves query performance",
+      "It eliminates the need for integration testing",
+      "It reduces storage requirements for historical data",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Transaction testing verifies consistency, rollback behavior, and proper enforcement of ACID principles.",
+    wrongAnswerExplanations: {
+      1: "Transactions focus on data integrity rather than optimization.",
+      2: "Integration testing still remains necessary.",
+      3: "Storage requirements are independent of transaction validation.",
+    },
+  },
+
+  {
+    id: "Q148",
+    category: "Data Validation & Database Testing",
+    day: 9,
+    careerLevel: "Senior",
+    question: "What is the primary purpose of data profiling during testing?",
+    answers: [
+      "Understand data distributions, patterns, anomalies, and quality characteristics before validation",
+      "Automatically generate production-ready indexes",
+      "Replace reconciliation testing completely",
+      "Deploy BI dashboards automatically",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Data profiling helps testers understand expected data characteristics and identify potential quality issues before validation begins.",
+    wrongAnswerExplanations: {
+      1: "Index recommendations may result from analysis, but profiling is broader.",
+      2: "Profiling supports, but does not replace, reconciliation efforts.",
+      3: "Dashboard deployment is unrelated to data profiling.",
+    },
+  },
+
+  {
     id: "Q149",
     category: "SQL Server Foundations",
     day: 1,
@@ -3358,6 +3809,276 @@ export const questions = [
       1: "Successful migration does not prove application behavior remains correct.",
       2: "Storage size alone cannot validate accuracy.",
       3: "Server restarts do not validate migrated data or functionality.",
+    },
+  },
+
+  {
+    id: "Q171",
+    category: "SQL Server Foundations",
+    day: 1,
+    careerLevel: "Mid",
+    question: "What is the primary difference between WHERE and HAVING in SQL?",
+    answers: [
+      "WHERE filters rows before grouping, while HAVING filters groups after aggregation",
+      "HAVING is always faster than WHERE because it runs later",
+      "WHERE can filter aggregate functions directly while HAVING cannot",
+      "WHERE is only used with JOINs while HAVING works with all queries",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "WHERE filters individual rows before grouping occurs. HAVING filters grouped results after aggregate calculations such as COUNT, SUM, or AVG have been performed.",
+    wrongAnswerExplanations: {
+      1: "Performance depends on query design and indexes, not simply the clause used.",
+      2: "Aggregate functions are typically used with HAVING, not WHERE.",
+      3: "WHERE can be used in many query types beyond JOIN operations.",
+    },
+  },
+
+  {
+    id: "Q172",
+    category: "SQL Server Foundations",
+    day: 1,
+    careerLevel: "Mid",
+    question:
+      "Which query correctly returns states with more than 100 customers?",
+    answers: [
+      "SELECT State FROM Customers GROUP BY State HAVING COUNT(*) > 100",
+      "SELECT State FROM Customers WHERE COUNT(*) > 100 GROUP BY State",
+      "SELECT State FROM Customers ORDER BY COUNT(*) > 100",
+      "SELECT DISTINCT State FROM Customers WHERE COUNT(*) > 100",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "HAVING is evaluated after grouping and can filter aggregated results such as COUNT(*).",
+    wrongAnswerExplanations: {
+      1: "Aggregate functions cannot be used directly in a WHERE clause.",
+      2: "ORDER BY sorts results rather than filtering them.",
+      3: "DISTINCT does not support aggregate filtering.",
+    },
+  },
+
+  {
+    id: "Q173",
+    category: "Python Backend Development",
+    day: 2,
+    careerLevel: "Mid",
+    question: "What is the key difference between a Python list and tuple?",
+    answers: [
+      "Lists are mutable while tuples are immutable",
+      "Tuples can only contain primitive values",
+      "Lists cannot be passed to functions",
+      "Tuples are always stored in less memory than lists",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Lists can be modified after creation, whereas tuples cannot be changed once created.",
+    wrongAnswerExplanations: {
+      1: "Tuples can store any Python object type.",
+      2: "Lists are regularly passed as function arguments.",
+      3: "Tuples are often more memory efficient, but not always by a guaranteed amount.",
+    },
+  },
+
+  {
+    id: "Q174",
+    category: "Python Backend Development",
+    day: 2,
+    careerLevel: "Mid",
+    question: "When would a tuple generally be preferred over a list?",
+    answers: [
+      "When the collection should remain unchanged after creation",
+      "When frequent modifications are required",
+      "When working with asynchronous functions",
+      "When storing dictionary values",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Tuples are useful when values represent fixed data that should not change.",
+    wrongAnswerExplanations: {
+      1: "Lists are generally better for frequent modifications.",
+      2: "Async programming does not require tuples.",
+      3: "Lists and tuples can both be stored inside dictionaries.",
+    },
+  },
+
+  {
+    id: "Q175",
+    category: "Python Backend Development",
+    day: 2,
+    careerLevel: "Mid",
+    question:
+      "Why might a tuple be chosen as a dictionary key instead of a list?",
+    answers: [
+      "Tuples are immutable and hashable when their contents are hashable",
+      "Tuples execute faster than dictionaries",
+      "Lists cannot contain strings",
+      "Tuples automatically guarantee uniqueness",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Dictionary keys must be hashable. Lists are mutable and therefore cannot serve as dictionary keys.",
+    wrongAnswerExplanations: {
+      1: "Dictionary behavior is unrelated to tuple execution speed.",
+      2: "Lists can absolutely contain strings.",
+      3: "Tuple values themselves are not guaranteed to be unique.",
+    },
+  },
+
+  {
+    id: "Q176",
+    category: "REST APIs",
+    day: 3,
+    careerLevel: "Mid",
+    question: "What is the difference between HTTP 401 and HTTP 403?",
+    answers: [
+      "401 indicates authentication is missing or invalid, while 403 means authentication succeeded but access is denied",
+      "401 means the resource does not exist, while 403 means authentication failed",
+      "401 and 403 are interchangeable and depend on developer preference",
+      "401 is used only for APIs while 403 is used only for websites",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "HTTP 401 indicates an authentication issue. HTTP 403 indicates authorization failure despite valid authentication.",
+    wrongAnswerExplanations: {
+      1: "404 represents a missing resource, not 401.",
+      2: "These status codes represent distinct situations.",
+      3: "Both status codes apply to APIs and websites.",
+    },
+  },
+
+  {
+    id: "Q177",
+    category: "REST APIs",
+    day: 3,
+    careerLevel: "Mid",
+    question:
+      "A valid user attempts to access an administrator-only endpoint. Which response is most appropriate?",
+    answers: [
+      "403 Forbidden",
+      "401 Unauthorized",
+      "404 Not Found",
+      "201 Created",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "The user is authenticated but lacks authorization to access the protected resource.",
+    wrongAnswerExplanations: {
+      1: "Authentication already succeeded.",
+      2: "The endpoint exists; access is simply restricted.",
+      3: "The request was not successful and no resource was created.",
+    },
+  },
+
+  {
+    id: "Q178",
+    category: "REST APIs",
+    day: 3,
+    careerLevel: "Mid",
+    question:
+      "A request contains no authentication token at all. Which status code is generally most appropriate?",
+    answers: [
+      "401 Unauthorized",
+      "403 Forbidden",
+      "409 Conflict",
+      "204 No Content",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "401 is used when authentication credentials are missing or invalid.",
+    wrongAnswerExplanations: {
+      1: "403 indicates authenticated users without sufficient privileges.",
+      2: "409 indicates a conflict with the current resource state.",
+      3: "204 indicates a successful request with no response body.",
+    },
+  },
+
+  {
+    id: "Q179",
+    category: "React Development",
+    day: 4,
+    careerLevel: "Mid",
+    question:
+      "What happens when useEffect is declared with an empty dependency array?",
+    answers: [
+      "It runs once after the component mounts and cleanup runs during unmount",
+      "It runs after every render",
+      "It executes before the component renders",
+      "It never executes",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "An empty dependency array causes the effect to run once after the initial render and cleanup on unmount.",
+    wrongAnswerExplanations: {
+      1: "That behavior occurs when no dependency array is provided.",
+      2: "Effects execute after rendering, not before.",
+      3: "useEffect always executes unless removed.",
+    },
+  },
+
+  {
+    id: "Q180",
+    category: "React Development",
+    day: 4,
+    careerLevel: "Mid",
+    question: "When does the cleanup function returned from useEffect execute?",
+    answers: [
+      "Before the effect reruns and when the component unmounts",
+      "Only when a state update fails",
+      "Only once during the initial render",
+      "Immediately after the effect finishes executing",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Cleanup functions prevent memory leaks by removing subscriptions, event listeners, and other resources before reruns or unmounting.",
+    wrongAnswerExplanations: {
+      1: "Cleanup is unrelated to failed state updates.",
+      2: "Cleanup can occur multiple times throughout a component lifecycle.",
+      3: "Cleanup waits until rerun or unmount events.",
+    },
+  },
+
+  {
+    id: "Q181",
+    category: "React Development",
+    day: 4,
+    careerLevel: "Mid",
+    question:
+      "What happens when useEffect is declared without a dependency array?",
+    answers: [
+      "The effect runs after every completed render",
+      "The effect runs only once",
+      "The effect runs before rendering begins",
+      "The effect executes only during state updates",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Without dependencies, React runs the effect after every render cycle.",
+    wrongAnswerExplanations: {
+      1: "An empty dependency array causes single execution behavior.",
+      2: "Effects always run after rendering.",
+      3: "Effects run after every render, not just state changes.",
+    },
+  },
+
+  {
+    id: "Q182",
+    category: "React Development",
+    day: 4,
+    careerLevel: "Mid",
+    question: "Why is the dependency array important in useEffect?",
+    answers: [
+      "It controls when React should rerun an effect based on value changes",
+      "It prevents state from updating inside components",
+      "It guarantees performance improvements in all scenarios",
+      "It replaces the need for event handlers",
+    ],
+    correctAnswer: 0,
+    explanation:
+      "Dependencies inform React which values should trigger effect re-execution when they change.",
+    wrongAnswerExplanations: {
+      1: "Component state updates continue to work normally.",
+      2: "Incorrect dependency management can still lead to performance issues.",
+      3: "Effects and event handlers solve different problems.",
     },
   },
 ].map((question) => ({

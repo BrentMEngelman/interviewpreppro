@@ -47,7 +47,7 @@ export default function DashboardPage() {
         <motion.div initial="hidden" animate="show" variants={{ hidden: {}, show: { transition: { staggerChildren: 0.045 } } }} className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {categories.map((category) => {
             const itemAnalytics = getCategoryAnalytics(category.name, state.questionStats);
-            return <motion.div key={category.name} variants={{ hidden: { opacity: 0, y: 8 }, show: { opacity: 1, y: 0 } }} transition={{ duration: 0.25 }}><CategoryCard category={category} analytics={itemAnalytics} /></motion.div>;
+            return <motion.div key={category.name} variants={{ hidden: { opacity: 0, y: 8 }, show: { opacity: 1, y: 0 } }} transition={{ duration: 0.25 }} className="h-full flex flex-col"><CategoryCard category={category} analytics={itemAnalytics} /></motion.div>;
           })}
         </motion.div>
       </section>
